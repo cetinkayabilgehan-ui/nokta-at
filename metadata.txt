@@ -1,0 +1,33 @@
+[general]
+name=Nokta At
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Drop points by typing coordinates, one after another, with a location note for each point.
+about=Nokta At ("drop a point") is a quick coordinate entry panel for QGIS, in the style of CAD survey software. Type Y and X, add a note about the place, press Enter and the panel is immediately ready for the next point.
+
+    Key features
+    • Keyboard-driven entry of consecutive points, with automatic point numbering.
+    • A free-text note for every location, shown as a map label and stored in the attribute table.
+    • Optional elevation (Z) value, stored as an attribute.
+    • Any coordinate reference system for input; points are transformed to the layer CRS.
+    • Paste coordinates from the clipboard.
+    • Undo the last point.
+    • Points are saved permanently in a GeoPackage next to the project (or in the QGIS profile if the project has not been saved), in a "Nokta At" layer with its own crosshair symbol.
+
+    The user interface is currently in Turkish.
+version=1.0.0
+author=Bilgehan Çetinkaya
+email=cetinkayabilgehan@gmail.com
+homepage=https://github.com/cetinkayabilgehan-ui/nokta-at
+tracker=https://github.com/cetinkayabilgehan-ui/nokta-at/issues
+repository=https://github.com/cetinkayabilgehan-ui/nokta-at
+changelog=
+    1.0.0 - First release.
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+server=False
+tags=coordinate,point,digitizing,survey,note,cad,netcad,gps,field
