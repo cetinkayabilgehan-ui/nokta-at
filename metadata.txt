@@ -16,13 +16,14 @@ about=Nokta At ("drop a point") is a quick coordinate entry panel for QGIS, in t
     • Points are saved permanently in a GeoPackage next to the project (or in the QGIS profile if the project has not been saved), in a "Nokta At" layer with its own crosshair symbol.
 
     The user interface is currently in Turkish.
-version=1.0.0
+version=1.0.1
 author=Bilgehan Çetinkaya
 email=cetinkayabilgehan@gmail.com
 homepage=https://github.com/cetinkayabilgehan-ui/nokta-at
 tracker=https://github.com/cetinkayabilgehan-ui/nokta-at/issues
 repository=https://github.com/cetinkayabilgehan-ui/nokta-at
 changelog=
+    1.0.1 - New icon.
     1.0.0 - First release.
 category=Vector
 icon=icon.png
